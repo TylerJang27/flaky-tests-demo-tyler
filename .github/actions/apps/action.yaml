@@ -62,6 +62,7 @@ runs:
       if: always()
       env:
         TRUNK_PUBLIC_API_ADDRESS: ${{ inputs.api-address }}
+        TRUNK_API_URL: ${{ inputs.api-address }}
       with:
         junit-paths: apps/*/test-results/*.xml
         org-slug: ${{ inputs.org-slug }}

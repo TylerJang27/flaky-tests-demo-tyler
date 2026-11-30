@@ -144,6 +144,7 @@ runs:
       uses: trunk-io/analytics-uploader@6bc623e3c4b7a80d7a35badde2a8e8be1e78605d # v3.0.0
       env:
         TRUNK_PUBLIC_API_ADDRESS: ${{ inputs.api-address }}
+        TRUNK_API_URL: ${{ inputs.api-address }}
       with:
         junit-paths: integrations/*/test-results/*.xml
         org-slug: ${{ inputs.org-slug }}
@@ -168,6 +169,7 @@ runs:
       uses: trunk-io/analytics-uploader@6bc623e3c4b7a80d7a35badde2a8e8be1e78605d # v3.0.0
       env:
         TRUNK_PUBLIC_API_ADDRESS: ${{ inputs.api-address }}
+        TRUNK_API_URL: ${{ inputs.api-address }}
         TRUNK_SWIFT_TEST_XUNIT_PATHS: integrations/swift/test-results-declarations/swift-swift-testing.xml
       with:
         org-slug: ${{ inputs.org-slug }}
@@ -185,6 +187,7 @@ runs:
       uses: trunk-io/analytics-uploader@6bc623e3c4b7a80d7a35badde2a8e8be1e78605d # v3.0.0
       env:
         TRUNK_PUBLIC_API_ADDRESS: ${{ inputs.api-address }}
+        TRUNK_API_URL: ${{ inputs.api-address }}
       with:
         xcresult-path: integrations/swift/test-results-xcresult/SwiftTestingUpload.xcresult
         org-slug: ${{ inputs.org-slug }}
@@ -204,6 +207,7 @@ runs:
       uses: trunk-io/analytics-uploader@6bc623e3c4b7a80d7a35badde2a8e8be1e78605d # v3.0.0
       env:
         TRUNK_PUBLIC_API_ADDRESS: ${{ inputs.api-address }}
+        TRUNK_API_URL: ${{ inputs.api-address }}
         TRUNK_USE_EXPERIMENTAL_XCRESULT_TEST_LOCATIONS: "true"
       with:
         xcresult-path: integrations/swift/test-results-xcresult/SwiftTestingUpload.xcresult
